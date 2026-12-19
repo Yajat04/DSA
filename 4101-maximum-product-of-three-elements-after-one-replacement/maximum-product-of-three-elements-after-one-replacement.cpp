@@ -31,9 +31,9 @@ public:
         long long crossProd = (long long)min1 * (long long)max1;
         long long minProd = min(minsProd, crossProd);
 
-
-        if(minProd < 0 && maxProd >= 0) return max((-1e5)*minProd, (1e5)*maxProd);
-        if(maxProd < 0) return (-1e5)*minProd;
-        return (1e5)*maxProd;
+        long long third = 100000LL;
+        if(minProd < 0 && maxProd >= 0) return max((-third)*minProd, (third)*maxProd);
+        if(maxProd < 0) return (-third)*minProd;
+        return (third)*maxProd;
     }
 };
